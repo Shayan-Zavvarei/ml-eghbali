@@ -1,4 +1,4 @@
-- Based on the Samuel, 1959, Machine Learning algorithm enable the computers to **learn** from data, and even **improve**  themselves, without being explicitly **programmed**. 
+ - Based on the Samuel, 1959, Machine Learning algorithm enable the computers to **learn** from data, and even **improve**  themselves, without being explicitly **programmed**. 
   
 - Tom Mitchell, 1977: A computer program is said to learn from experience E with respect to some task T and some performance measure P, if its performance on T, as measured by P, improves with experience E. 
 ---
